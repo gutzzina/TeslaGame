@@ -362,7 +362,10 @@
 "Assets/Scripts/PlayerMovement.cs"
 "Assets/Scripts/PreguntaTrivia.cs"
 "Assets/Scripts/RoadGenerator.cs"
+"Assets/Scripts/testColission.cs"
 "Assets/Scripts/TriviaActivator.cs"
+"Assets/Scripts/TutorialManager.cs"
+"Assets/tutorial.cs"
 -langversion:9.0
 
 /deterministic
