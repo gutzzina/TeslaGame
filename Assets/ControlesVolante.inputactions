@@ -1,0 +1,55 @@
+{
+    "version": 1,
+    "name": "ControlesVolante",
+    "maps": [
+        {
+            "name": "Conduccion",
+            "id": "fa22154d-8fe9-49ad-89f1-908872f5e0cb",
+            "actions": [
+                {
+                    "name": "Subir Velocidad",
+                    "type": "Button",
+                    "id": "4072fa7e-a7c0-414d-a3f1-22441b0f4a45",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Bajar Velocidad",
+                    "type": "Button",
+                    "id": "a6b6cec4-abd8-48f6-ae22-ba2fa6b85f1d",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "4d8c0e4d-80e5-4021-a7be-67d088a006d0",
+                    "path": "<Gamepad>/leftStick/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Subir Velocidad",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "21b8cc5f-bd51-4c25-ae6e-73e2b4a73edd",
+                    "path": "<Gamepad>/leftStick/down",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Bajar Velocidad",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
