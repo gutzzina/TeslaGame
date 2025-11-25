@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\seltc\\OneDrive\\Desktop\\BackUps\\ConAudio\\TeslaGame-controlesVolante\\TeslaGame-controlesVolante\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6187895-1791-0A2F-4A05-7D542F540972}|Assembly-CSharp.csproj|c:\\users\\seltc\\onedrive\\desktop\\backups\\conaudio\\teslagame-controlesvolante\\teslagame-controlesvolante\\assets\\scripts\\phasesequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6187895-1791-0A2F-4A05-7D542F540972}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\phasesequence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6187895-1791-0A2F-4A05-7D542F540972}|Assembly-CSharp.csproj|C:\\Users\\seltc\\OneDrive\\Desktop\\BackUps\\ConAudio\\TeslaGame-controlesVolante\\TeslaGame-controlesVolante\\assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6187895-1791-0A2F-4A05-7D542F540972}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6187895-1791-0A2F-4A05-7D542F540972}|Assembly-CSharp.csproj|C:\\Users\\seltc\\OneDrive\\Desktop\\BackUps\\ConAudio\\TeslaGame-controlesVolante\\TeslaGame-controlesVolante\\assets\\scripts\\tutorialmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6187895-1791-0A2F-4A05-7D542F540972}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tutorialmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TutorialManager.cs",
+              "DocumentMoniker": "C:\\Users\\seltc\\OneDrive\\Desktop\\BackUps\\ConAudio\\TeslaGame-controlesVolante\\TeslaGame-controlesVolante\\Assets\\Scripts\\TutorialManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TutorialManager.cs",
+              "ToolTip": "C:\\Users\\seltc\\OneDrive\\Desktop\\BackUps\\ConAudio\\TeslaGame-controlesVolante\\TeslaGame-controlesVolante\\Assets\\Scripts\\TutorialManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TutorialManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T23:45:50.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\seltc\\OneDrive\\Desktop\\BackUps\\ConAudio\\TeslaGame-controlesVolante\\TeslaGame-controlesVolante\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\seltc\\OneDrive\\Desktop\\BackUps\\ConAudio\\TeslaGame-controlesVolante\\TeslaGame-controlesVolante\\Assets\\Scripts\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerMovement.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAADwv5YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T23:43:38.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PhaseSequence.cs",
+              "DocumentMoniker": "C:\\Users\\seltc\\OneDrive\\Desktop\\BackUps\\ConAudio\\TeslaGame-controlesVolante\\TeslaGame-controlesVolante\\Assets\\Scripts\\PhaseSequence.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PhaseSequence.cs",
+              "ToolTip": "C:\\Users\\seltc\\OneDrive\\Desktop\\BackUps\\ConAudio\\TeslaGame-controlesVolante\\TeslaGame-controlesVolante\\Assets\\Scripts\\PhaseSequence.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PhaseSequence.cs",
+              "ViewState": "AgIAAPoBAAAAAAAAAAAswC0CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T23:22:58.223Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

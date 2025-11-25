@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/chad.unity
+    guid: 6482a247b2d08c9409f687864b28fdf2
+  - enabled: 1
+    path: Assets/Scenes/Nucleo_02.unity
+    guid: c4a302dcbd90cdb47b67384e864adbf0
+  - enabled: 1
+    path: Assets/Scenes/CinematicaPrueba.unity
+    guid: f079081f281d64d4b8cad1a3bccaf7c1
+  m_configObjects: {}
